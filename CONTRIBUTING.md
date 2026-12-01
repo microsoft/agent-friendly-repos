@@ -1,0 +1,46 @@
+> **Audience**: People proposing changes to this handbook.
+> **Source of truth for**: Documentation contribution scope and review expectations.
+
+# Contributing
+
+Contributions can improve an explanation, correct a claim, clarify a limitation,
+or add a self-contained example. An issue describing a confusing passage is
+useful even without a proposed rewrite.
+
+## Proposing a change
+
+Identify the reader's question and the page that should answer it. Explain what
+is missing or misleading, then propose the smallest coherent improvement.
+Keep each topic in its authoritative page and link to it from other pages.
+
+A pull request should describe the change, its reason, the evidence supporting
+any factual claims, and how the revised text and links were checked. If the
+change affects the handbook's scope or organization, propose the design in an
+issue before making a large revision.
+
+## Writing expectations
+
+Use plain language and start unfamiliar ideas with a concrete example. Label
+invented examples as illustrative. Explain when advice applies and where it
+has limitations. Distinguish a recommendation from an observed result.
+
+For numerical or comparative claims, provide a public source, describe what was
+measured, and state the relevant scope. If evidence cannot be shared, make the
+example illustrative or remove the claim. Link to third-party material with
+appropriate attribution; include copied text or images only with permission
+and any required notices.
+
+Each page should identify its audience and the topic for which it is the source
+of truth. Keep the [reading paths](README.md) and local links consistent with
+renames or new pages.
+
+## Content boundary
+
+Keep contributions within the [documentation-only scope](README.md#scope).
+Executable code, automation, installable packages, and runnable skills are
+outside this handbook's current scope. Do not include credentials, private
+conversation records, confidential material, or personal data in examples.
+
+Before submitting, read the changed page as someone unfamiliar with the
+original project: can they understand the example, follow the links, and tell
+what action the guidance suggests?

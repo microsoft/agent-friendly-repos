@@ -1,0 +1,44 @@
+> **Audience**: Developers and maintainers working with AI coding assistants.
+> **Source of truth for**: This handbook's purpose, scope, and reading paths.
+
+# Agent-Friendly Repositories
+
+Practical guidance for organizing repositories so people and AI assistants can
+find the right context, make changes, and check their work.
+
+Imagine asking an assistant to add an option to a report generator. It needs to
+find the component, understand the expected behavior, identify the affected
+tests, and update the user guide. A useful repository makes those connections
+visible. This handbook explains how to build and maintain that kind of context.
+
+Treat the repository as an interface for its contributors: make conventions
+discoverable, show which documents are authoritative, and connect requested
+changes to evidence that they work.
+
+## Start with a real task
+
+Read [Getting started](docs/getting-started.md) for a small adoption exercise.
+The examples throughout the handbook are fictional and illustrative; they are
+not measurements of a particular project's results.
+
+| Your question | Read |
+|---|---|
+| Where should conventions and explanations live? | [Repository structure](docs/repository-structure.md) |
+| How should an assistant work through a change? | [Change workflow](docs/change-workflow.md) |
+| How do we keep related files and generated content consistent? | [Repository-management notes](docs/repo-management/README.md) |
+| How can we check whether the guidance helps our project? | [Adoption checklist](docs/adoption-checklist.md) |
+| Why is the handbook organized this way? | [Design history](docs/design-history.md) |
+
+## Scope
+
+This is a documentation-only handbook. It contains prose, checklists, and
+illustrative examples. It includes no application code, scripts, executable
+workflows, models, datasets, or runnable agent skills.
+
+The practices are recommendations to adapt to a project's size, tools, and
+risks. Instruction files can guide an assistant, but access controls, tests,
+and human review still need their own enforcement. This handbook makes no
+guarantee about an assistant's correctness or the time a team will save.
+
+See [Contributing](CONTRIBUTING.md) to suggest a correction or share a
+publication-ready example.
