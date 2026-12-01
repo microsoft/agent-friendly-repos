@@ -7,6 +7,25 @@ Contributions can improve an explanation, correct a claim, clarify a limitation,
 or add a self-contained example. An issue describing a confusing passage is
 useful even without a proposed rewrite.
 
+## Contributor License Agreement
+
+Most contributions require you to agree to a Contributor License Agreement
+(CLA) declaring that you have the right to, and actually do, grant us the rights
+to use your contribution. For details, visit
+[Microsoft Contributor License Agreements](https://cla.opensource.microsoft.com).
+
+Microsoft's CLA bot can report whether you need to provide an agreement and
+post instructions on a pull request. Follow those instructions when they
+appear. You only need to complete the agreement once across repositories using
+Microsoft's CLA.
+
+Maintainers must confirm the required CLA coverage before accepting external
+contributions. If a CLA check does not appear, verify the integration and the
+contributor's coverage; an absent check does not establish an exemption.
+
+Contributions to this handbook are made under its [MIT license](LICENSE).
+Participation follows the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
+
 ## Proposing a change
 
 Identify the reader's question and the page that should answer it. Explain what
