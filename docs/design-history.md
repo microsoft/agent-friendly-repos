@@ -38,3 +38,21 @@ operational records, or numerical claims about a source project's performance.
 **Reason**: Readers should be able to understand the advice and its limits
 without access to another project's private context. Future empirical claims
 need accessible evidence and an explicit account of their scope.
+
+## Microsoft open-source governance baseline
+
+**Date**: 2026-12-01
+
+**Decision**: License the handbook under MIT and include local conduct,
+security-reporting, and support guidance. Document Microsoft's CLA requirements
+in the contribution guide and link community resources from the README.
+
+**Reason**: Readers and contributors need explicit reuse terms and routes for
+contributions, support, and concerns. The files follow the
+[Microsoft repository templates](https://github.com/microsoft/repo-templates),
+with project-specific support information. Local policy pages remain available
+when the repository is cloned or downloaded.
+
+These documents describe the project's policies. Their presence does not verify
+that repository settings, CLA automation, or internal release approvals have
+been configured or completed.
