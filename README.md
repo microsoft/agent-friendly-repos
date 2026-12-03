@@ -45,19 +45,33 @@ publication-ready example.
 
 ## Community and support
 
-Participation follows the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
-See [Support](SUPPORT.md) for questions and documentation feedback, and
-[Security](SECURITY.md) for the security-reporting process. The
+Participation follows the
+[Microsoft Open Source Code of Conduct](https://opensource.microsoft.com/codeofconduct/).
+See the local [Code of Conduct resources](CODE_OF_CONDUCT.md) for contact
+information and [Support](SUPPORT.md) for questions and documentation feedback. The
 [contribution guide](CONTRIBUTING.md#contributor-license-agreement) explains
 Microsoft's Contributor License Agreement requirements.
 
-## License
+## Security reporting
 
-This handbook is licensed under the [MIT license](LICENSE).
+**Do not report security vulnerabilities through public GitHub issues.**
+For reporting locations, contact information, and policies, follow
+[Microsoft's security-reporting guidance](https://aka.ms/SECURITY.md).
+The local [Security policy](SECURITY.md) links to the same maintained guidance.
+
+## License and use terms
+
+Copyright (c) Microsoft Corporation and contributors.
+
+Microsoft and any contributors license the documentation and other content in
+this repository under the
+[Creative Commons Attribution 4.0 International Public License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+See [LICENSE](LICENSE) for the full legal terms.
 
 ## Trademarks
 
 This project may contain trademarks or logos for projects, products, or services.
+The content license does not grant rights to use names, logos, or trademarks.
 Authorized use of Microsoft trademarks or logos is subject to and must follow
 [Microsoft's Trademark & Brand Guidelines](https://www.microsoft.com/legal/intellectualproperty/trademarks/usage/general).
 Use of Microsoft trademarks or logos in modified versions of this project must

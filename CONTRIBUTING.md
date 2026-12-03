@@ -9,9 +9,9 @@ useful even without a proposed rewrite.
 
 ## Contributor License Agreement
 
-Most contributions require you to agree to a Contributor License Agreement
-(CLA) declaring that you have the right to, and actually do, grant us the rights
-to use your contribution. For details, visit
+All contributions to this project must be made subject to Microsoft's
+Contributor License Agreement (CLA), declaring that you have the right to, and
+actually do, grant us the rights to use your contribution. For details, visit
 [Microsoft Contributor License Agreements](https://cla.opensource.microsoft.com).
 
 Microsoft's CLA bot can report whether you need to provide an agreement and
@@ -19,11 +19,12 @@ post instructions on a pull request. Follow those instructions when they
 appear. You only need to complete the agreement once across repositories using
 Microsoft's CLA.
 
-Maintainers must confirm the required CLA coverage before accepting external
+Maintainers must confirm the required CLA coverage before accepting
 contributions. If a CLA check does not appear, verify the integration and the
 contributor's coverage; an absent check does not establish an exemption.
 
-Contributions to this handbook are made under its [MIT license](LICENSE).
+Contributions to this handbook are made under its
+[Creative Commons Attribution 4.0 International license](LICENSE).
 Participation follows the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Proposing a change

@@ -43,6 +43,10 @@ need accessible evidence and an explicit account of their scope.
 
 **Date**: 2026-12-01
 
+**Status**: The licensing decision is superseded by
+[CC BY 4.0 content release](#cc-by-40-content-release). The community, security,
+and support guidance remains applicable.
+
 **Decision**: License the handbook under MIT and include local conduct,
 security-reporting, and support guidance. Document Microsoft's CLA requirements
 in the contribution guide and link community resources from the README.
@@ -56,3 +60,23 @@ when the repository is cloned or downloaded.
 These documents describe the project's policies. Their presence does not verify
 that repository settings, CLA automation, or internal release approvals have
 been configured or completed.
+
+## CC BY 4.0 content release
+
+**Date**: 2026-12-03
+
+**Decision**: Apply Creative Commons Attribution 4.0 International (CC BY 4.0)
+to the handbook's documentation and other content. Place the full license text
+in the root LICENSE file and identify the current use terms in the README and
+contribution guide. Require all contributions to be subject to Microsoft's CLA.
+
+**Reason**: Follow the content-specific publication guidance for this
+documentation-only project. The license text comes from the
+[Microsoft documentation template](https://github.com/microsoft/repo-templates/blob/main/projections/microsoft.docs/LICENSE).
+The README also provides the official Code of Conduct link, trademark notice,
+and direct security-reporting instructions. Replace unrelated product-branded
+ignore-file boilerplate with exclusions for local editor, operating-system,
+and credential files.
+
+The earlier MIT decision is retained as history. These document changes do not
+establish naming-process clearance or authorize a repository visibility change.
