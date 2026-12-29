@@ -7,6 +7,10 @@
 
 **Date**: 2026-12-01
 
+**Status**: The scope is partly superseded by the
+[second edition](#second-edition-verification-specifications-results-and-research-practice),
+which adds example checkers.
+
 **Decision**: The first edition contains human-facing guidance, checklists, and
 illustrative examples. It excludes executable implementations and runnable
 agent skills.
@@ -80,3 +84,25 @@ and credential files.
 
 The earlier MIT decision is retained as history. These document changes do not
 establish naming-process clearance or authorize a repository visibility change.
+
+## Second edition: verification, specifications, results, and research practice
+
+**Date**: 2026-12-29
+
+**Decision**: Add pages on verifying assistant work, specifications tested by
+blind rebuilds, experiments with agents, writing for readers, results and
+claims, turning lessons into checks, and public release. Extend the existing
+pages with related practices. Add a small set of standard-library example
+checkers with tests, licensed under MIT in `LICENSE-CODE`; the documentation
+remains under CC BY 4.0.
+
+**Reason**: The first edition explained how to organize context. Teams using
+assistants for sustained work also need ways to confirm that reported work was
+done, keep published numbers tied to data, and run experiments whose results
+hold up. Some practices are mechanical enough to enforce with a check, so the
+handbook now shows small examples of such checks. Examples remain
+fictional and illustrative, following
+[the earlier decision](#separate-reusable-guidance-from-project-specific-evidence).
+
+**Supersedes**: The scope portion of
+[Documentation-only first edition](#documentation-only-first-edition).

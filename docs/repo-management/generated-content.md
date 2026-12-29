@@ -30,6 +30,17 @@ mechanism in the producing system. Explain how names remain unique and how
 renames are handled. For incremental work, unchanged files should be reused
 only when their relevant inputs and generation conditions still match.
 
+Give each source item a stable identifier, such as a numbered rule in a policy
+document, and derive output names from it. A generated check named after rule
+`R-14` can be traced to its source and regenerated alone when that rule
+changes.
+
+## Keep shipped and regenerated outputs side by side
+
+When a process reruns work to confirm an earlier result, write the new outputs
+to a separate location and keep the originals. Comparing the two is often the
+point of the rerun; overwriting the original removes the evidence.
+
 ## Preserve the path back to the inputs
 
 Record enough information to answer:
@@ -61,3 +72,7 @@ Update the input, generator, or supported override; regenerate; and verify that
 the original example is corrected without losing required behavior. Link the
 resolved issue to the change. Track any remaining gaps explicitly. Related
 files can be coordinated through [dependency records](file-dependencies.md).
+A check that compares committed outputs with a fresh regeneration catches
+direct edits; see [from lesson to checker](from-lesson-to-checker.md). Numbers
+derived from generated results are covered in
+[results and claims](results-and-claims.md).

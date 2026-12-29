@@ -20,7 +20,13 @@ project's needs; the checklist is not a certification or numerical score.
 | Are prior mistakes available before similar work? | Triggered lessons connected to regression examples |
 | Can another session resume unfinished work? | A current handoff with verification and next actions |
 | Can a reviewer verify the actual requested outcome? | Evidence from the relevant entry point and checks |
+| Was every requested item done, or the gap stated? | A per-item account with the commands that ran and when |
+| Can someone implement the specification without the code? | A blind rebuild and its resolved ambiguity log |
+| Does every published number trace to recorded results? | A results manifest, claim check, and freshness check |
+| Did experiments fix their plan before seeing results? | A dated plan, held-out data, and recorded exclusions and failures |
+| Has a recurring lesson become a check? | A check that fails on the original mistake |
 | Can the intended reader understand the result? | A reader walkthrough separate from technical correctness checks |
+| Is public material built and checked separately from working files? | A release build with a forbidden-terms scan and checksums |
 
 ## Interpret the evidence carefully
 

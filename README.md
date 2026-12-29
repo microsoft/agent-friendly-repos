@@ -25,15 +25,20 @@ not measurements of a particular project's results.
 |---|---|
 | Where should conventions and explanations live? | [Repository structure](docs/repository-structure.md) |
 | How should an assistant work through a change? | [Change workflow](docs/change-workflow.md) |
-| How do we keep related files and generated content consistent? | [Repository-management notes](docs/repo-management/README.md) |
+| How do I know the assistant actually did what it reported? | [Verifying agent work](docs/verifying-agent-work.md) |
+| Can someone implement our specification without our code? | [Specifications that stand alone](docs/specs-that-stand-alone.md) |
+| How should we run experiments with assistants? | [Experiments with agents](docs/experiments-with-agents.md) |
+| How should assistants write for human readers? | [Writing for readers](docs/writing-for-readers.md) |
+| How do we keep related files, generated content, and published numbers consistent? | [Repository-management notes](docs/repo-management/README.md) |
 | How can we check whether the guidance helps our project? | [Adoption checklist](docs/adoption-checklist.md) |
 | Why is the handbook organized this way? | [Design history](docs/design-history.md) |
 
 ## Scope
 
-This is a documentation-only handbook. It contains prose, checklists, and
-illustrative examples. It includes no application code, scripts, executable
-workflows, models, datasets, or runnable agent skills.
+This handbook is mainly prose, checklists, and illustrative examples. It also
+includes a few short [example checkers](examples/checkers/README.md) that
+illustrate checks the pages describe. It includes no application code,
+executable workflows, models, datasets, or runnable agent skills.
 
 The practices are recommendations to adapt to a project's size, tools, and
 risks. Instruction files can guide an assistant, but access controls, tests,
@@ -66,7 +71,9 @@ Copyright (c) Microsoft Corporation and contributors.
 Microsoft and any contributors license the documentation and other content in
 this repository under the
 [Creative Commons Attribution 4.0 International Public License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
-See [LICENSE](LICENSE) for the full legal terms.
+See [LICENSE](LICENSE) for the full legal terms. The code in
+[examples/checkers](examples/checkers/README.md) is licensed under the
+[MIT License](LICENSE-CODE).
 
 ## Trademarks
 

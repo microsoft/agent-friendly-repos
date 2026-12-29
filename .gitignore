@@ -14,3 +14,7 @@ Desktop.ini
 *.pem
 *.key
 *.pfx
+
+# Python bytecode from running the example checkers
+__pycache__/
+*.pyc

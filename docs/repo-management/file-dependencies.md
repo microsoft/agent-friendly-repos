@@ -49,3 +49,10 @@ were followed.
 Build-system dependencies and documentation relationships can coexist. Use
 existing regeneration mechanisms for mechanical work, with explicit judgment
 steps for the parts that need interpretation.
+
+## Include the explanatory material
+
+Groups often stop at code, tests, and the specification. Explanations of the
+same behavior drift too: case studies, presentation slides, provenance
+records, and the continuous-integration configuration that runs the tests.
+Include them in the group when they describe the behavior being changed.
