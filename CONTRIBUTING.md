@@ -25,6 +25,8 @@ contributor's coverage; an absent check does not establish an exemption.
 
 Contributions to this handbook are made under its
 [Creative Commons Attribution 4.0 International license](LICENSE).
+Contributions to the example checkers are made under the
+[MIT License](LICENSE-CODE).
 Participation follows the [Microsoft Open Source Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## Proposing a change
@@ -56,10 +58,14 @@ renames or new pages.
 
 ## Content boundary
 
-Keep contributions within the [documentation-only scope](README.md#scope).
-Executable code, automation, installable packages, and runnable skills are
-outside this handbook's current scope. Do not include credentials, private
-conversation records, confidential material, or personal data in examples.
+Keep contributions within the [handbook's scope](README.md#scope).
+An example checker belongs in [examples/checkers](examples/checkers/README.md)
+when a handbook page describes the check, the script uses only the language's
+standard library, and a test shows it fails on the mistake and passes on correct
+input. Application code, automation workflows, installable packages, and
+runnable skills are outside the current scope. Do not include credentials,
+private conversation records, confidential material, or personal data in
+examples.
 
 Before submitting, read the changed page as someone unfamiliar with the
 original project: can they understand the example, follow the links, and tell

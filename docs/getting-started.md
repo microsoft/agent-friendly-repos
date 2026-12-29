@@ -43,6 +43,17 @@ Record remaining uncertainty and any missing context. Treat one successful
 task as an example, not evidence that the repository supports every task or
 assistant equally well.
 
+## Ask for a restatement and a thin first result
+
+Before the assistant starts, ask it to restate the task and list its
+independent parts. A wrong restatement costs one exchange to correct; a wrong
+implementation costs much more.
+
+For work with several steps, ask for a minimal version of every step before
+any step is polished. A rough end-to-end result shows where the real problems
+are. [Verifying agent work](verifying-agent-work.md) describes how to confirm
+that each reported step was actually done.
+
 ## Expand where the work justifies it
 
 Use the [adoption checklist](adoption-checklist.md) to choose the next gap.

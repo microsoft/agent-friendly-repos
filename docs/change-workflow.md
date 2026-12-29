@@ -46,6 +46,13 @@ For an existing feature, preserve established contracts while extending them.
 A newly written specification and matching tests can still describe a
 regression if earlier requirements were overlooked.
 
+Check that each new test can fail. Run it against the code before the change
+and confirm that it fails, then confirm that it passes afterward. A test that
+passes both times checks nothing about the change. Tests should exercise the
+behavior; a test that only searches the output for a keyword can pass without
+the feature working. When a task comes with a reference solution, apply it and
+run the tests before using it to judge other work.
+
 ## Implement and update related material
 
 Use existing naming and error-handling conventions. Follow the relevant
@@ -63,3 +70,5 @@ Read the user guide from the reader's perspective as well. A passing test does
 not establish that someone can discover and use the feature. State what was
 checked, what changed, and what remains unresolved. If required validation is
 blocked, explain the gap instead of presenting it as completed work.
+[Verifying agent work](verifying-agent-work.md) lists common ways reported work
+falls short and the evidence that catches each one.

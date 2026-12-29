@@ -36,6 +36,31 @@ the relevant area rather than loading them for unrelated work.
 This handbook describes those mechanisms without distributing active assistant
 instruction files or runnable skills.
 
+A short entry point is a means to an end. What matters is that its content
+applies to most tasks, changes rarely, and is not duplicated elsewhere. A
+longer entry point that meets those tests works better than a short one that
+sends the assistant searching for rules it needs on every task.
+
+## Give the reading order
+
+Tell assistants which documents to consult, and in what order. A common order
+is: the entry point, then the component overview, then the behavior
+specification, then the implementation and tests, and finally design history
+and maintenance notes when the reason for a choice matters. Plans describe
+intended work; read them for direction and check the specification for current
+behavior.
+
+Add a short table of where recurring information lives, such as the data
+location, the service that hosts results, or the command that refreshes a
+cache. Without it, each new session rediscovers the same facts.
+
+## Record project status
+
+A repository that is paused, winding down, or being archived should say so at
+its entry point, with a status file that records the goals, what was finished,
+what remains, and how someone would resume. Plans left without a status read
+as current work.
+
 ## Make authority and status visible
 
 A document's opening should say who it serves and what topic it owns. Mark

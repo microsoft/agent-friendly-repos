@@ -42,6 +42,22 @@ Review entries as the system changes. A resolved implementation bug may still
 need a regression check. An obsolete entry can retain its historical context
 while being removed from the active checklist.
 
+When an entry recurs after it was recorded, consider turning it into an
+automated check. [From lesson to checker](from-lesson-to-checker.md) describes
+the steps from catalog entry to continuous-integration gate.
+
+## Generalize the lesson
+
+A fix that works for the example at hand may not work for the next one. Before
+accepting a lesson, ask whether it depends on one data set, one repository, or
+one set of inputs. Rules tuned to a single collection, or hard-coded lists of
+cases, often fail on the next collection. Test the lesson on a different
+example before recording it as general.
+
+Record experiments that failed as well as those that succeeded. A failed
+approach, with the reason it failed, saves the next contributor from trying it
+again.
+
 ## Evaluate improvements with evidence
 
 For generated findings, retain the review criteria and reasons behind accepted,
@@ -57,3 +73,5 @@ classification procedure before interpreting comparisons.
 Describe the tested scope, unresolved cases, and important differences between
 versions. An assistant's self-assessment can be review input, but it does not
 replace independent evidence of correctness.
+[Experiments with agents](../experiments-with-agents.md) covers planning and
+reporting such evaluations in more detail.

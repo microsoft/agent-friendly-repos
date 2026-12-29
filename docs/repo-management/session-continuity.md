@@ -18,6 +18,29 @@ Names help orientation; they do not prove that the loaded context or working
 directory is correct. The handoff should identify those explicitly when they
 matter.
 
+When several sessions or people work in one repository at the same time, give
+each its own working copy (for example, a separate `git worktree`). An
+assistant cleaning up its own changes can otherwise discard someone else's
+uncommitted work. If a repository needs different credentials for different
+remotes, record which identity pushes where.
+
+## Keep a checkpoint during long work
+
+Long sessions lose detail as their context fills. Keep a short checkpoint file
+that the session updates as it works:
+
+| Section | Illustrative content |
+|---|---|
+| Goal and acceptance criteria | Empty-category option; the three cases in the behavior table |
+| Established facts | Options reach the report builder through `cli.py` |
+| Decisions and rejected approaches | Rejected inferring categories from data; the list must be supplied |
+| Progress | Spec and tests done; entry point in progress |
+| Next action | Pass the option from `cli.py` to the report builder |
+
+A new session reads the checkpoint first and continues from it. A script that
+records the branch, uncommitted changes, open tasks, and the checkpoint at the
+end of a session makes the handoff below quick to produce.
+
 ## Leave a compact handoff
 
 | Include | Illustrative content |
