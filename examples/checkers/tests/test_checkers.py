@@ -41,7 +41,7 @@ class ResultsClaims(unittest.TestCase):
             self.assertEqual(len(check_results_claims.unsupported(text, self.VALUES, {})), 1, text)
 
     def test_code_urls_and_separators_are_skipped(self):
-        text = "Run `--threshold 0.75` (see https://arxiv.org/abs/2401.01234), 1,234.5 rows.\n```\nx = 0.99\n```\n"
+        text = "Run `--threshold 0.75` (see https://example.org/report/2401.01234), 1,234.5 rows.\n```\nx = 0.99\n```\n"
         self.assertEqual(check_results_claims.unsupported(text, self.VALUES, {}), [])
 
     def test_allowlisted_token_passes(self):

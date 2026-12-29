@@ -21,7 +21,7 @@ Before running the main experiment, record:
 - The data split: which examples are for tuning and which are held out.
 - The metrics, and how each is computed by code.
 - The stopping rule for tuning, and any limit on trade-offs (for example,
-  "accept a precision gain only if recall drops by less than five points").
+  "accept a precision gain only if recall stays within an agreed margin").
 - Exclusion rules: which runs may be dropped, and why.
 
 Commit the plan with a date. When the tuned version is final, record its
