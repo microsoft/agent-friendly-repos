@@ -48,9 +48,8 @@ regression if earlier requirements were overlooked.
 
 Check that each new test can fail. Run it against the code before the change
 and confirm that it fails, then confirm that it passes afterward. A test that
-passes both times checks nothing about the change. Tests should exercise the
-behavior; a test that only searches the output for a keyword can pass without
-the feature working. When a task comes with a reference solution, apply it and
+passes both times checks nothing about the change. Tests should run the
+behavior and check its result. When a task comes with a reference solution, apply it and
 run the tests before using it to judge other work.
 
 ## Implement and update related material

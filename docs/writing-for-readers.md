@@ -13,9 +13,9 @@ with no matching rows. Turn it on with `--show-empty`." Background follows for
 readers who want it.
 
 Assistants tend toward a recognizable style: long preambles, abstract labels,
-lists of three, and balanced contrasts. Asking for a different style in each
-request is unreliable. A short writing guide in the repository, linked from
-the assistant entry point, makes the expectation available every time.
+lists of three, and balanced contrasts. A short writing guide in the
+repository, linked from the assistant entry point, makes the expectation
+available in every session.
 
 ## Lead with the point
 

@@ -43,8 +43,7 @@ command a user would run, and check that the new branch executes. A search for
 callers of a new function is a quick first check.
 
 Test with the same tools and inputs the user has. If users run the tool on
-their own files, a test fixture designed by the implementer is weaker evidence
-than one real input.
+their own files, include at least one real input in the test.
 
 ## Treat success as a claim with evidence
 
@@ -53,9 +52,8 @@ includes the command that ran, when it ran, the revision it ran against, and
 the count of tests executed. An exit code of zero from a command that ran no
 tests, or ran the wrong ones, is a common false success.
 
-Reports derived from inputs should be regenerated when the inputs change. A
-build tool's freshness rule works well here: if any input is newer than the
-report, the report is stale. See
+Reports derived from inputs should be regenerated when the inputs change. If
+any input's recorded fingerprint no longer matches, the report is stale. See
 [Results and claims](repo-management/results-and-claims.md) for checking this
 automatically.
 
@@ -67,15 +65,13 @@ outputs too. Removing only the visible symptom leaves the cause in place.
 
 For claims that are hard to check directly, a second, independent review can
 help: give another session the output and the evidence and ask it to confirm or
-refute each claim. Treat agreement as review input; it does not replace a check
-against the actual system.
+refute each claim. Confirm each claim it accepts against the actual system.
 
 ## Start with a minimal complete result
 
 For multi-step work, produce a thin version of every step before deepening any
 one of them. A pipeline that reads, transforms, and reports a small input end
-to end shows where the real problems are. Three polished first stages with no
-report show nothing about the last stage.
+to end shows where the real problems are.
 
 Restating the task in your own words before starting, and listing its
 independent parts, catches misunderstandings early.

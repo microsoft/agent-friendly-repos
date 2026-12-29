@@ -46,8 +46,7 @@ assistant equally well.
 ## Ask for a restatement and a thin first result
 
 Before the assistant starts, ask it to restate the task and list its
-independent parts. A wrong restatement costs one exchange to correct; a wrong
-implementation costs much more.
+independent parts. Correcting a restatement takes one exchange.
 
 For work with several steps, ask for a minimal version of every step before
 any step is polished. A rough end-to-end result shows where the real problems

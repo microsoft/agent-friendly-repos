@@ -36,9 +36,17 @@ class ResultsClaims(unittest.TestCase):
         problems = check_results_claims.unsupported("Accuracy was 94%.", self.VALUES, {})
         self.assertEqual(len(problems), 1)
 
+    def test_percent_scale_errors_fail(self):
+        for text in ("F1 was 0.83%.", "Improved by 1%.", "Accuracy was -0.912."):
+            self.assertEqual(len(check_results_claims.unsupported(text, self.VALUES, {})), 1, text)
+
+    def test_code_urls_and_separators_are_skipped(self):
+        text = "Run `--threshold 0.75` (see https://arxiv.org/abs/2401.01234), 1,234.5 rows.\n```\nx = 0.99\n```\n"
+        self.assertEqual(check_results_claims.unsupported(text, self.VALUES, {}), [])
+
     def test_allowlisted_token_passes(self):
-        allow = {"1.5": "version number"}
-        self.assertEqual(check_results_claims.unsupported("Version 1.5.", self.VALUES, allow), [])
+        allow = {"3.12": "Python version"}
+        self.assertEqual(check_results_claims.unsupported("Requires Python 3.12.", self.VALUES, allow), [])
 
 
 class Freshness(unittest.TestCase):
@@ -48,11 +56,12 @@ class Freshness(unittest.TestCase):
             data.write_text("a,b\n", encoding="utf-8")
             record = {"result": "accuracy.json",
                       "inputs": {"samples.csv": hashlib.sha256(data.read_bytes()).hexdigest()}}
-            provenance = Path(tmp) / "accuracy.provenance.json"
+            (Path(tmp) / "provenance").mkdir()
+            provenance = Path(tmp) / "provenance" / "accuracy.json"
             provenance.write_text(json.dumps(record), encoding="utf-8")
-            self.assertEqual(check_freshness.stale_inputs(str(provenance)), [])
+            self.assertEqual(check_freshness.stale_inputs(str(provenance), tmp), [])
             data.write_text("a,b\n1,2\n", encoding="utf-8")
-            self.assertEqual(len(check_freshness.stale_inputs(str(provenance))), 1)
+            self.assertEqual(len(check_freshness.stale_inputs(str(provenance), tmp)), 1)
 
 
 class GeneratedEdits(unittest.TestCase):
@@ -74,6 +83,11 @@ class GeneratedEdits(unittest.TestCase):
             self.assertEqual(check_generated_edits.check(str(manifest)), [])
             (root / "reference.md").write_text("# Options\n--show-empty (edited)\n", encoding="utf-8")
             self.assertEqual(len(check_generated_edits.check(str(manifest))), 1)
+            (root / "reference.md").unlink()
+            self.assertIn("missing", check_generated_edits.check(str(manifest))[0])
+            (root / "reference.md").write_text("# Options\n--show-empty\n", encoding="utf-8")
+            (root / "options.txt").unlink()
+            self.assertIn("failed", check_generated_edits.check(str(manifest))[0])
 
 
 if __name__ == "__main__":

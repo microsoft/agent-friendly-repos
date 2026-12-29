@@ -26,8 +26,7 @@ Each step costs more to build and is harder to ignore.
 | 4 | Check in the test suite or continuous integration | A mistake that recurs after step 3 or is costly when missed |
 
 Move a lesson up the ladder when it recurs after being recorded, especially
-when an assistant repeats it across separate sessions. Instructions guide
-behavior; checks enforce it.
+when an assistant repeats it across separate sessions.
 
 ## Decide whether a check is worth building
 

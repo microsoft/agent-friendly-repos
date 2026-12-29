@@ -36,10 +36,8 @@ the relevant area rather than loading them for unrelated work.
 This handbook describes those mechanisms without distributing active assistant
 instruction files or runnable skills.
 
-A short entry point is a means to an end. What matters is that its content
-applies to most tasks, changes rarely, and is not duplicated elsewhere. A
-longer entry point that meets those tests works better than a short one that
-sends the assistant searching for rules it needs on every task.
+Put content in the entry point when it applies to most tasks, changes rarely,
+and is not duplicated elsewhere, whatever the resulting length.
 
 ## Give the reading order
 

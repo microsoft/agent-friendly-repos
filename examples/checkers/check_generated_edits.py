@@ -24,14 +24,23 @@ def check(manifest_path: str) -> list[str]:
     problems = []
     for entry in entries:
         committed = root / entry["output"]
+        source = entry["source"]
+        if not committed.exists():
+            problems.append(f"{entry['output']} is missing; regenerate it from {source}.")
+            continue
         with tempfile.TemporaryDirectory() as tmpdir:
             fresh = Path(tmpdir) / committed.name
             command = [part.replace("{tmp}", str(fresh)) for part in entry["command"]]
-            subprocess.run(command, cwd=root, check=True)
-            if fresh.read_bytes() != committed.read_bytes():
+            result = subprocess.run(command, cwd=root, check=False)
+            if result.returncode != 0 or not fresh.exists():
+                problems.append(
+                    f"{entry['output']}: regeneration command failed or wrote no output "
+                    f"(exit status {result.returncode})."
+                )
+            elif fresh.read_bytes() != committed.read_bytes():
                 problems.append(
                     f"{entry['output']} differs from a fresh regeneration. "
-                    f"This file is generated from {entry['source']}; edit that file "
+                    f"This file is generated from {source}; edit that file "
                     f"and regenerate instead of editing the output."
                 )
     return problems

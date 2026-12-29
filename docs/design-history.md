@@ -99,8 +99,8 @@ remains under CC BY 4.0.
 **Reason**: The first edition explained how to organize context. Teams using
 assistants for sustained work also need ways to confirm that reported work was
 done, keep published numbers tied to data, and run experiments whose results
-hold up. Several of these practices proved effective only once enforced by a
-check, so the handbook now shows small examples of such checks. Examples remain
+hold up. Some practices are mechanical enough to enforce with a check, so the
+handbook now shows small examples of such checks. Examples remain
 fictional and illustrative, following
 [the earlier decision](#separate-reusable-guidance-from-project-specific-evidence).
 

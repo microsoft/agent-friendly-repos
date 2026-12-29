@@ -58,10 +58,10 @@ and the expected outputs, then test the description with a
 
 Text that will appear outside the team, such as issue comments, pull request
 descriptions, and release notes, should be approved by a person before it is
-posted. Assistants can draft; people publish.
+posted.
 
-Follow the organization's release review process. A clean scan supports that
-review and does not replace it.
+Follow the organization's release review process, and include the scan
+report in that review.
 
 ## Handle reports after release
 

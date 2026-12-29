@@ -62,7 +62,7 @@ Keep the tool under test separate from the source of correct answers. A
 detector should not also define the ground truth it is scored against.
 
 Check the test cases themselves. A task labeled "impossible" should be checked
-against every state the rules allow it to reach, beyond its starting state. A
+against every state the rules allow it to reach. A
 reference solution should be applied and its tests run before it is used for
 scoring.
 

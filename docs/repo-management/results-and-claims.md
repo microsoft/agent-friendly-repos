@@ -21,8 +21,8 @@ Markdown, generate the tables or the sections that contain numbers.
 
 A claim checker then scans human-written text for statistic-shaped tokens,
 such as percentages and decimals, and fails when a number does not appear in
-the manifest. Legitimate exceptions, such as a year or a version number, go in
-an allowlist with a reason for each entry. The
+the manifest. Legitimate exceptions, such as a two-part version number like
+3.12, go in an allowlist with a reason for each entry. The
 [example checkers](../../examples/checkers/README.md) include a small version.
 
 ## Detect stale results
@@ -33,8 +33,8 @@ that ran. Store the fingerprints with the result. A freshness check recomputes
 them and lists results whose inputs changed. It can also say whether the fix
 needs a full rerun or only a cheaper re-scoring of existing outputs.
 
-The same rule applies to reports generally: when any input is newer than the
-report, regenerate the report before quoting it.
+The same rule applies to reports generally: when any input's fingerprint
+changes, regenerate the report before quoting it.
 
 ## Detect incomplete results
 
@@ -61,8 +61,7 @@ Write a small provenance record beside each set of results:
 | Time and operator | When it ran, and who or what started it |
 | Gaps | Inputs that failed or were skipped, with reasons |
 
-Capture these values while the work happens. Reconstructing them later from a
-paper or from memory is unreliable.
+Capture these values while the work happens.
 
 ## Keep one index of current reports
 
